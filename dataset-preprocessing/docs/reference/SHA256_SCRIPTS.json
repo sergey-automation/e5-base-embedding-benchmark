@@ -1,0 +1,22 @@
+{
+  "build_flibusta_full_manifest.py": "9fc5b70e569b47b9532979c8c9470b93877098aa04e20a3949022544cf8e59b3",
+  "compact_flibusta_manifest.py": "c3b90a50eb166c07516f2ec8ff1bda78d2024f9641286d796762ccbed9887867",
+  "build_flibusta_book_metadata.py": "a7f8244d84871e4916c5cda4f43bcdedf26266406476d2575840633ac780c557",
+  "add_total_chars_and_audit.py": "015877a3ac9fe5c1e86787e9f69f7c2da09f148c8c3f3ac7a0d44160c181377b",
+  "mark_flibusta_duplicates.py": "7d64cb89b93f40d8d1c74e0bd57e8b6051b51318dfa6551e93867f0cf9b5bea8",
+  "audit_zero_text_fb2.py": "52d657134769e31df51552de444df22295c040a5e74e68b9af3a96b53099acb8",
+  "recount_18_flibusta_books.py": "2cd3b1ff84351d0ac7df99071af0c15fd5d2778f9a0141fa061f12b52d554a25",
+  "audit_invalid_tokens.py": "a84650e46e93017f0bcbb431d6e31406e5c9aee591da333fa0e8e233073da2c3",
+  "fb2_xml_repair.py": "ac115d5a0596534141a21e720d48fb952ca981fc5fee993aa8aed67839c60bee",
+  "flibusta_text_v2.py": "f28a284c76cd309107b32cbb3f3cb9a847f9658f3b0a8e0e2a1bb86adbd7ea5d",
+  "overnight_flibusta.py": "4bbb49e459f315e9a7a58c14ce0f295c8d19ef8977d9a4edbb76d71e81318205",
+  "rebuild_flibusta_v2.py": "2efb5f382ca104b8d9c9707735dc3d579b11881bac99b22e3724816157bfbb2d",
+  "analyze_flibusta_manifest_duplicates.py": "51bfc3845bfa267f283b73aa0b23613a907f7907cc6c0f57dcf82cfd92248ad3",
+  "mark_near_duplicates_manifest.py": "ad4994efa5dccd8f85b788de01e97799f77df9c904af67034236de1fe14640b4",
+  "find_different_author_duplicates.py": "b815fef86c753e7c3dcdbbcb301aa258df7536085c9d0c525a60aba716bb6fd0",
+  "promote_flibusta_v2_to_main.py": "4048435ca60b5d6b0e6612cd4207d38e5fc837cb2d7045e6dbaa32b3125f2a38",
+  "flibusta_preflight_finalize_v2_fixed.py": "162020b6dc70da7581163fb2fcc5b05ace9477bc51e1d618e957d7c5cf764655",
+  "generate_flibusta_chunks_v3.py": "e822ac35a2815be29351e79fdc0a41226df0171d5b5dc45b947ac6d10039632e",
+  "verify_flibusta_chunks.py": "08c6c9cf3b6df420a2a854c74fd0d3c92aba1e39f349ac7255334f8dd1bcfe34",
+  "monitor_flibusta_chunks.py": "84da4b58c8921f89b5f75dc436daca6ecc4fb1cef3bd53ec0d4dfb1b21cdd560"
+}
